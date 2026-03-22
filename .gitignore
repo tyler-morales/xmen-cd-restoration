@@ -1,0 +1,4 @@
+.DS_Store
+# Ignore the actual virtual hard drive (too big for GitHub)
+**/*.qcow2
+**/*.utm/
